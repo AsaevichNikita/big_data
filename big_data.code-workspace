@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Загрузки/Jupyter notebooks Viazankin/data"
+		},
+		{
+			"path": "../../Загрузки/Jupyter notebooks Viazankin/examples"
+		},
+		{
+			"path": "../../Загрузки/Jupyter notebooks Viazankin/images"
+		}
+	],
+	"settings": {}
+}
